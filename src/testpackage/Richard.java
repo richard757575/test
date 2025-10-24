@@ -1,5 +1,5 @@
 package testpackage;
 
-public class tastclass {
+public class Richard {
 
 }
